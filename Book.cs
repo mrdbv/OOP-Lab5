@@ -62,7 +62,6 @@ namespace Library
             }
             finally
             {
-                // Виконується завжди - і при успіху, і при помилці.
                 Console.WriteLine("Constructor worked perfectly");
             }
         }
